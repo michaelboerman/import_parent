@@ -1,6 +1,6 @@
+import inspect
 import os
 import sys
-import inspect
 from typing import Union
 
 
@@ -20,7 +20,7 @@ def _count_levels(path: str) -> int:
     return levels
 
 
-def add_parent_to_path(path: Union[str, int] = "..") -> str:
+def add_parent_to_path(path: Union[str, int] = "..") -> str:  # noqa: FA100
     """
     Add a parent directory (relative to the caller) to sys.path.
 
