@@ -14,6 +14,16 @@ def test_integer_levels_adds_path():
         sys.path[:] = original_sys_path
 
 
+def test_resolves_path_relative_to_calling_file():
+    original_sys_path = sys.path.copy()
+    expected = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+    try:
+        assert add_parent_to_path(1) == expected
+    finally:
+        sys.path[:] = original_sys_path
+
+
 def test_string_levels_adds_path():
     original_sys_path = sys.path.copy()
 
