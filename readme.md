@@ -36,7 +36,8 @@ Using `add_parent_to_path` avoids the need for the following janky modification 
 ```python
 import os
 import sys
-up_one_level = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
+
+up_one_level = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 if up_one_level not in sys.path:
     sys.path.append(up_one_level)
 ```

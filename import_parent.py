@@ -1,6 +1,6 @@
+import inspect
 import os
 import sys
-import inspect
 from typing import Union
 
 

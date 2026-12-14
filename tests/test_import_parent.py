@@ -1,5 +1,6 @@
-import sys
 import os
+import sys
+
 from import_parent import add_parent_to_path
 
 
